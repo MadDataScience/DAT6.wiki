@@ -1,0 +1,25 @@
+| Week | Theme | Date | Topic |
+|:-----:|:-----:|:-----:|:-----:|
+|  1 | Getting Started |4/14  |Intro and History of Data Science|
+|||4/16  |Python|
+|  2 | Getting Data |4/21  |SQL and Relational Theory|
+|||4/23  |APIs, JSON, and Mongo|
+|  3 | Exploring Data |4/28  |Structuring Data|
+|||4/30  |Probability, A/B Tests & Statistical Significance|
+|  4 | Linear Models |5/5    |Intro to ML and Linear Regression, ANOVA|
+|||5/7    |Logistic Regression, Regularization|
+|  5 | Hidden Factors |5/12  |Principal Components Analysis|
+|||5/14  |Clustering: Hierarchical and K-Means|
+|  6 | Time Series Analysis |5/19  |ARMA|
+|||5/21  |Project Elevator Pitches|
+|  7 | Nonlinear Models |5/26  | **NO CLASS**  |
+|||5/28  |Neural Networks|
+|  8 | Model Selection |6/2    |Guest Lecture TBD|
+|||6/4    |Grid Search and Parameter Selection|
+| 9 | Big Data |6/9    |IPython.parallel & ~StarCluster|
+|||6/11  |Hadoop|
+| 10 | Special Topics |6/16 |Guest Lectures & Workshop|
+|||6/18 |Guest Lectures & Workshop|
+| 11 | Final Projects |6/23 |Final Presentations|
+|||6/25 |Final Presentations|
+| 12 | Future Directions |6/30 |Next Steps|
