@@ -1,6 +1,6 @@
 | Week | Theme | Date | Topic |
 |:-----:|:-----:|:-----:|:-----:|
-|  1 | Getting Started |4/14  |Intro and History of Data Science|
+|  1 | Getting Started |4/14  |[Intro and History of Data Science](http://eklypse.github.io/DAT6/DS_Lec01-Intro.slides.html?theme=ga)|
 |||4/16  |Python|
 |  2 | Getting Data |4/21  |SQL and Relational Theory|
 |||4/23  |APIs, JSON, and Mongo|
