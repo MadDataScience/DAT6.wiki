@@ -16,7 +16,7 @@
 |||5/28  |Neural Networks|
 |  8 | Model Selection |6/2    |Guest Lecture TBD|
 |||6/4    |Grid Search and Parameter Selection|
-| 9 | Big Data |6/9    |IPython.parallel & ~StarCluster|
+| 9 | Big Data |6/9    |IPython.parallel & StarCluster|
 |||6/11  |Hadoop|
 | 10 | Special Topics |6/16 |Guest Lectures & Workshop|
 |||6/18 |Guest Lectures & Workshop|
