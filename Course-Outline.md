@@ -1,7 +1,7 @@
 | Week | Theme | Date | Topic | Lecture Notebook | Lecture Slides | Lab Notebook |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|  1 | Getting Started |4/14  |Intro and History of Data Science| [DS_Lec01-Intro.html](http://eklypse.github.io/DAT6/DS_Lec01-Intro.html) | [DS_Lec01-Intro.slides.html](http://eklypse.github.io/DAT6/DS_Lec01-Intro.slides.html?theme=ga)
-|||4/16  |Python| | |
+|  1 | Getting Started |4/14  |Intro and History of Data Science| [DS_Lec01-Intro.html](http://eklypse.github.io/DAT6/DS_Lec01-Intro.html) | [DS_Lec01-Intro.slides.html](http://eklypse.github.io/DAT6/DS_Lec01-Intro.slides.html?theme=ga) [DS_Lec01-Python-Intro.pdf](http://eklypse.github.io/DAT6/DS_Lec01-Python-Intro.pdf) | [DS_Lab01-Python-Numpy](http://eklypse.github.io/DAT6/DS_Lab01-Python-Numpy.html)
+|||4/16  |Python| | [DS_Lec02-Python-Libraries.pdf](http://eklypse.github.io/DAT6/DS_Lec02-Python-Libraries.pdf) [DS_Lec02-Git.pdf](http://eklypse.github.io/DAT6/DS_Lec02-Git.pdf)  |
 |  2 | Getting Data |4/21  |SQL and Relational Theory|
 |||4/23  |APIs, JSON, and Mongo|
 |  3 | Exploring Data |4/28  |Structuring Data|
