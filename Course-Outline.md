@@ -2,7 +2,7 @@
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |  1 | Getting Started |4/14  |Intro and History of Data Science| [DS_Lec01-Intro](http://eklypse.github.io/DAT6/DS_Lec01-Intro.html) | [DS_Lec01-Intro.slides](http://eklypse.github.io/DAT6/DS_Lec01-Intro.slides.html?theme=ga) [DS_Lec01-Python-Intro.pdf](http://eklypse.github.io/DAT6/DS_Lec01-Python-Intro.pdf) | [DS_Lab01-Python-Numpy](http://eklypse.github.io/DAT6/DS_Lab01-Python-Numpy.html)
 |||4/16  |Python| | [DS_Lec02-Python-Libraries.pdf](http://eklypse.github.io/DAT6/DS_Lec02-Python-Libraries.pdf) [DS_Lec02-Git.pdf](http://eklypse.github.io/DAT6/DS_Lec02-Git.pdf) | [DS_Lab02-Git.pdf](http://eklypse.github.io/DAT6/DS_Lab02-Git.pdf) | [DS_Lab02-Python-Pandas](http://eklypse.github.io/DAT6/DS_Lab02-Python-Pandas.html)
-|  2 | Getting Data |4/21  |SQL and Relational Theory| [DS_Lec03-RDBMS](http://eklypse.github.io/DAT6/DS_Lec03-RDBMS.html) | [DS_Lec03-RDBMS.slides](http://eklypse.github.io/DAT6/DS_Lec03-RDBMS.slides.html?theme=ga) | (DS_Lab03-RDBMS)[http://eklypse.github.io/DAT6/DS_Lab03-RDBMS.html]
+|  2 | Getting Data |4/21  |SQL and Relational Theory| [DS_Lec03-RDBMS](http://eklypse.github.io/DAT6/DS_Lec03-RDBMS.html) | [DS_Lec03-RDBMS.slides](http://eklypse.github.io/DAT6/DS_Lec03-RDBMS.slides.html?theme=ga) | [DS_Lab03-RDBMS](http://eklypse.github.io/DAT6/DS_Lab03-RDBMS.html)
 |||4/23  |APIs, JSON, and Mongo|
 |  3 | Exploring Data |4/28  |Structuring Data|
 |||4/30  |Probability, A/B Tests & Statistical Significance|
