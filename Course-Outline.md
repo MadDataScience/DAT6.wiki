@@ -4,9 +4,9 @@
 |||4/16  |Python| | [DS_Lec02-Python-Libraries.pdf](http://eklypse.github.io/DAT6/DS_Lec02-Python-Libraries.pdf) [DS_Lec02-Git.pdf](http://eklypse.github.io/DAT6/DS_Lec02-Git.pdf) | [DS_Lab02-Git.pdf](http://eklypse.github.io/DAT6/DS_Lab02-Git.pdf) | [DS_Lab02-Python-Pandas](http://eklypse.github.io/DAT6/DS_Lab02-Python-Pandas.html)
 |  2 | Getting Data |4/21  |SQL and Relational Theory| [DS_Lec03-RDBMS](http://eklypse.github.io/DAT6/DS_Lec03-RDBMS.html) | [DS_Lec03-RDBMS.slides](http://eklypse.github.io/DAT6/DS_Lec03-RDBMS.slides.html?theme=ga) | [DS_Lab03-RDBMS](http://eklypse.github.io/DAT6/DS_Lab03-RDBMS.html)
 |||4/23  |APIs, JSON, and Mongo| [DS_Lec04-API](http://eklypse.github.io/DAT6/DS_Lec04-API.html) | [DS_Lec04-API.slides](http://eklypse.github.io/DAT6/DS_Lec04-API.slides.html?theme=ga) | [DS_Lab04-API](http://eklypse.github.io/DAT6/DS_Lab04-API.html)
-|  3 | Exploring Data |4/28  |Structuring Data|
-|||4/30  |Probability, A/B Tests & Statistical Significance|
-|  4 | Linear Models |5/5    |Intro to ML and Linear Regression, ANOVA|
+|  3 | Statistics |4/28  |Probability, A/B Tests & Statistical Significance|
+|||4/30  |Intro to ML and Linear Regression, ANOVA|
+|  4 |  |[5/5](https://www.google.com/calendar/render?eid=bzFpZjJobnRyaHFjMmg1ZnRrZXJpbTVtM3MgY2tmajhtN2NzYWRwbmxkNnZoaGdoZTJkOGdAZw&ctz=America/Los_Angeles&sf=true&output=xml)    | Guest Speaker: [Paco Nathan](http://liber118.com/pxn/)|
 |||5/7    |Logistic Regression, Regularization|
 |  5 | Hidden Factors |5/12  |Principal Components Analysis|
 |||5/14  |Clustering: Hierarchical and K-Means|
