@@ -12,7 +12,7 @@
 |    |5/14  |Clustering: Hierarchical and K-Means| | | | Midterm Assessment
 |  6 |5/19  |Time Series Analysis |
 |    |5/21  |Project Elevator Pitches| | | | Projects Live on Github
-|  7 |5/26  | **NO CLASS**  |
+|  7 |5/26  | **NO CLASS**  | — | — | —
 |    |5/28  |Nonlinear Models| | | | Peer Feedback Due
 |  8 |6/2    |Guest Lecture TBD|
 |    |6/4    |Model Selection| | | | Working Model
