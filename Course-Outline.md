@@ -7,15 +7,15 @@
 |  3 |4/28  |Probability & Statistics| [DS_Lec05-Stats](http://eklypse.github.io/DAT6/DS_Lec05-Stats.html) | [DS_Lec05-Stats.slides](http://eklypse.github.io/DAT6/DS_Lec05-Stats.slides.html?theme=ga)| [DS_Lab05-Stats](http://eklypse.github.io/DAT6/DS_Lab05-Stats.html) | Week 2 Homework
 |    |4/30  |Machine Learning, Multiple Linear Regression, ANOVA| [DS_Lec06-ML](http://eklypse.github.io/DAT6/DS_Lec06-ML.html) | [DS_Lec06-ML.slides](http://eklypse.github.io/DAT6/DS_Lec06-ML.slides.html?theme=ga#/) | [DS_Lab06-ML](http://eklypse.github.io/DAT6/DS_Lab06-ML.html)
 |  4 |[5/5](https://www.google.com/calendar/render?eid=bzFpZjJobnRyaHFjMmg1ZnRrZXJpbTVtM3MgY2tmajhtN2NzYWRwbmxkNnZoaGdoZTJkOGdAZw&ctz=America/Los_Angeles&sf=true&output=xml)    | Guest Speaker: [Paco Nathan](http://liber118.com/pxn/)| |[Nine Decades of Machine Learning](http://eklypse.github.io/DAT6/ga_nine_decades.pdf) | |
-|    |5/7    |Choice Modeling| |[Introduction to Choice Modeling](http://eklypse.github.io/DAT6/DS_Lec08-ChoiceModelingGA.pdf) | [Lab - Choice Modeling](http://eklypse.github.io/DAT6/DS_Lab08-Choice%20Modeling.html) |Formal Project Proposals
-|  5 |5/12  |Principal Components Analysis|
-|    |5/14  |Clustering: Hierarchical and K-Means| | | | Midterm Assessment
-|  6 |5/19  |Time Series Analysis |
-|    |5/21  |Project Elevator Pitches| | | | Projects Live on Github
-|  7 |5/26  | **NO CLASS**  | — | — | —
-|    |5/28  |Nonlinear Models| | | | Peer Feedback Due
+|    |5/7    |Choice Modeling & Logistic Regression| |[Introduction to Choice Modeling](http://eklypse.github.io/DAT6/DS_Lec08-ChoiceModelingGA.pdf) | [Lab - Choice Modeling](http://eklypse.github.io/DAT6/DS_Lab08-Choice%20Modeling.html) |Formal Project Proposals
+|  5 |5/12  |Bayes, Text Mining, and Cross Validation|
+|    |5/14  |Principal Components Analysis| | | | 
+|  6 |5/19  |Time Series Analysis         | | | | Midterm Assessment
+|    |5/21  |Project Elevator Pitches     | | | | Projects Live on Github
+|  7 |5/26  | **NO CLASS**            | — | — | —
+|    |5/28  |Clustering: Hierarchical and K-Means| | | | Peer Feedback Due
 |  8 |6/2    |Guest Lecture TBD|
-|    |6/4    |Model Selection| | | | Working Model
+|    |6/4    |Nonlinear Models & Model Selection| | | | Working Model
 | 9  |6/9    |IPython.parallel & StarCluster|
 |    |6/11  |Hadoop|
 | 10 |6/16 |Guest Lectures & Workshop|
