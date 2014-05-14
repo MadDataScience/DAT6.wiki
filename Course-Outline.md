@@ -9,7 +9,7 @@
 |  4 |[5/5](https://www.google.com/calendar/render?eid=bzFpZjJobnRyaHFjMmg1ZnRrZXJpbTVtM3MgY2tmajhtN2NzYWRwbmxkNnZoaGdoZTJkOGdAZw&ctz=America/Los_Angeles&sf=true&output=xml)    | Guest Speaker: [Paco Nathan](http://liber118.com/pxn/)| |[Nine Decades of Machine Learning](http://eklypse.github.io/DAT6/ga_nine_decades.pdf) | |
 |    |5/7    |Choice Modeling & Logistic Regression| |[Introduction to Choice Modeling](http://eklypse.github.io/DAT6/DS_Lec08-ChoiceModelingGA.pdf) | [Lab - Choice Modeling](http://eklypse.github.io/DAT6/DS_Lab08-Choice%20Modeling.html) |Formal Project Proposals
 |  5 |5/12  |Bayes, Text Mining, and Cross Validation|
-|    |5/14  |Midterm Review| | | | 
+|    |5/14  |Time Series Analysis & Regularization| | | | 
 |  6 |5/19  |Principal Components Analysis         | | | | 
 |    |5/21  |Project Elevator Pitches     | | | | Projects Live on Github
 |  7 |5/26  | **NO CLASS**            | — | — | — | Midterm Assessment Due
