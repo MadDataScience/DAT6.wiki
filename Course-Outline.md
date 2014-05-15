@@ -8,8 +8,8 @@
 |    |4/30  |Machine Learning, Multiple Linear Regression, ANOVA| [DS_Lec06-ML](http://eklypse.github.io/DAT6/DS_Lec06-ML.html) | [DS_Lec06-ML.slides](http://eklypse.github.io/DAT6/DS_Lec06-ML.slides.html?theme=ga#/) | [DS_Lab06-ML](http://eklypse.github.io/DAT6/DS_Lab06-ML.html)
 |  4 |[5/5](https://www.google.com/calendar/render?eid=bzFpZjJobnRyaHFjMmg1ZnRrZXJpbTVtM3MgY2tmajhtN2NzYWRwbmxkNnZoaGdoZTJkOGdAZw&ctz=America/Los_Angeles&sf=true&output=xml)    | Guest Speaker: [Paco Nathan](http://liber118.com/pxn/)| |[Nine Decades of Machine Learning](http://eklypse.github.io/DAT6/ga_nine_decades.pdf) | |
 |    |5/7    |Choice Modeling & Logistic Regression| |[Introduction to Choice Modeling](http://eklypse.github.io/DAT6/DS_Lec08-ChoiceModelingGA.pdf) | [Lab - Choice Modeling](http://eklypse.github.io/DAT6/DS_Lab08-Choice%20Modeling.html) |Formal Project Proposals
-|  5 |5/12  |Bayes, Text Mining, and Cross Validation|
-|    |5/14  |Time Series Analysis & Regularization| | | | 
+|  5 |5/12  |Bayes, Text Mining, and Cross Validation| [DS_Lec09-Bayes](http://eklypse.github.io/DAT6/DS_Lec09-Bayes.html) | [DS_Lec09-Bayes.slides](http://eklypse.github.io/DAT6/DS_Lec09-Bayes.slides.html?theme=ga) | [DS_Lab09-TM](http://eklypse.github.io/DAT6/DS_Lab09-TM.html)
+|    |5/14  |Time Series Analysis & Regularization| [DS_Lec10-Midterm](http://eklypse.github.io/DAT6/DS_Lec10-Midterm.html) | [DS_Lec10-Midterm.slides](eklypse.github.io/DAT6/DS_Lec10-Midterm.slides.html?theme=ga) | [DS_Lab10-Regularization](http://eklypse.github.io/DAT6/DS_Lab10-Regularization.html) | 
 |  6 |5/19  |Principal Components Analysis         | | | | 
 |    |5/21  |Project Elevator Pitches     | | | | Projects Live on Github
 |  7 |5/26  | **NO CLASS**            | — | — | — | Midterm Assessment Due
