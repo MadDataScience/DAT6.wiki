@@ -10,7 +10,7 @@
 |    |5/7    |Choice Modeling & Logistic Regression| |[Introduction to Choice Modeling](http://eklypse.github.io/DAT6/DS_Lec08-ChoiceModelingGA.pdf) | [Lab - Choice Modeling](http://eklypse.github.io/DAT6/DS_Lab08-Choice%20Modeling.html) |Formal Project Proposals
 |  5 |5/12  |Bayes, Text Mining, and Cross Validation| [DS_Lec09-Bayes](http://eklypse.github.io/DAT6/DS_Lec09-Bayes.html) | [DS_Lec09-Bayes.slides](http://eklypse.github.io/DAT6/DS_Lec09-Bayes.slides.html?theme=ga) | [DS_Lab09-TM](http://eklypse.github.io/DAT6/DS_Lab09-TM.html)
 |    |5/14  |Time Series Analysis & Regularization| [DS_Lec10-Midterm](http://eklypse.github.io/DAT6/DS_Lec10-Midterm.html) | [DS_Lec10-Midterm.slides](eklypse.github.io/DAT6/DS_Lec10-Midterm.slides.html?theme=ga) | [DS_Lab10-Regularization](http://eklypse.github.io/DAT6/DS_Lab10-Regularization.html) | 
-|  6 |5/19  |Principal Components Analysis | [DS_Lec11-PCA](http://eklypse.github.io/DAT6/DS_Lec11-PCA.html)| [DS_Lec11-PCA.slides](http://eklypse.github.io/DAT6/DS_Lec11-PCA.slides.html?theme=ga) | [DS_Lab11-PCA](http://eklypse.github.io/DAT6/DS_Lab11-PCA.html) | 
+|  6 |5/19  |Principal Components Analysis | [DS_Lec11-PCA](http://eklypse.github.io/DAT6/DS_Lec11-PCA.html)| [DS_Lec11-PCA.slides](http://eklypse.github.io/DAT6/DS_Lec11-PCA.slides.html?theme=ga) | [DS_Lab11-PCA](http://eklypse.github.io/DAT6/DS_Lab11-PCA.html) | DS_HW09-NB-Classifier
 |    |5/21  |Project Elevator Pitches     | | | | Projects Live on Github
 |  7 |5/26  | **NO CLASS**            | — | — | — | Midterm Assessment Due
 |    |5/28  |Clustering: Hierarchical and K-Means| | | | Peer Feedback Due
